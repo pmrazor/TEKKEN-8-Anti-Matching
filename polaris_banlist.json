@@ -1,6 +1,6 @@
 {
     "merged_at": "2026/08/29 05:00:05",
-    "total": 1639,
+    "total": 1640,
     "list": [
         {
             "lang": "ko",
@@ -18030,6 +18030,17 @@
             "lag": true,
             "family": false,
             "updated_at": "2026/11/14 02:28:06"
+        },
+        {
+            "lang": "ja",
+            "name": "THIS",
+            "uid": "459120261019115611",
+            "pid": "648nRBQHbDhE",
+            "region": false,
+            "hack": true,
+            "lag": false,
+            "family": false,
+            "updated_at": "2026/11/28 18:01:31"
         }
     ]
 }
