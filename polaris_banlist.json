@@ -1,6 +1,6 @@
 {
     "merged_at": "2026/08/29 05:00:05",
-    "total": 1640,
+    "total": 1641,
     "list": [
         {
             "lang": "ko",
@@ -18041,6 +18041,17 @@
             "lag": false,
             "family": false,
             "updated_at": "2026/11/28 18:01:31"
+        },
+        {
+            "lang": "en",
+            "name": "Alamat ng Pinya",
+            "uid": "965506261004143950",
+            "pid": "5EGTEnBhe5y4",
+            "region": false,
+            "hack": false,
+            "lag": true,
+            "family": false,
+            "updated_at": "2026/11/30 19:24:17"
         }
     ]
 }
