@@ -1,6 +1,6 @@
 {
     "merged_at": "2026/08/29 05:00:05",
-    "total": 1641,
+    "total": 1642,
     "list": [
         {
             "lang": "ko",
@@ -18052,6 +18052,17 @@
             "lag": true,
             "family": false,
             "updated_at": "2026/11/30 19:24:17"
+        },
+        {
+            "lang": "ja",
+            "name": "のだめアンター誰?",
+            "uid": "968378261107133041",
+            "pid": "397EyH6N2mEy",
+            "region": false,
+            "hack": false,
+            "lag": true,
+            "family": true,
+            "updated_at": "2026/12/01 14:30:02"
         }
     ]
 }
