@@ -1,6 +1,6 @@
 {
     "merged_at": "2026/08/29 05:00:05",
-    "total": 1642,
+    "total": 1643,
     "list": [
         {
             "lang": "ko",
@@ -18063,6 +18063,17 @@
             "lag": true,
             "family": true,
             "updated_at": "2026/12/01 14:30:02"
+        },
+        {
+            "lang": "ko",
+            "name": "happy",
+            "uid": "263115190916084621",
+            "pid": "5Y34eEMYQdrM",
+            "region": false,
+            "hack": false,
+            "lag": true,
+            "family": false,
+            "updated_at": "2026/12/03 01:16:38"
         }
     ]
 }
