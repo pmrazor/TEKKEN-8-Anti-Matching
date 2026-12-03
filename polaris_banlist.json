@@ -1,6 +1,6 @@
 {
     "merged_at": "2026/08/29 05:00:05",
-    "total": 1643,
+    "total": 1644,
     "list": [
         {
             "lang": "ko",
@@ -18074,6 +18074,17 @@
             "lag": true,
             "family": false,
             "updated_at": "2026/12/03 01:16:38"
+        },
+        {
+            "lang": "ko",
+            "name": "Atom",
+            "uid": "884417230310142205",
+            "pid": "3Yy4Q5NdJYhh",
+            "region": false,
+            "hack": false,
+            "lag": true,
+            "family": false,
+            "updated_at": "2026/12/04 01:26:27"
         }
     ]
 }
